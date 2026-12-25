@@ -19,7 +19,7 @@ Plain HTML, CSS and JavaScript, with no build step. `npm start` serves it and `n
 ## Limits
 
 - Where an answer says "my model" or "my calculation", it comes from a simulation with numbers I chose. The README of each page says which, and lists its sources.
-- Your answers are not saved or sent anywhere. Reload and you get a fresh paper.
+- Your answers stay in this browser tab and are not sent anywhere. Close the tab and you get a fresh paper.
 - I wrote the wrong options for fun. Some of them may be a little bit right.
 
 Built with Claude Code. Fonts: Tiro Telugu and Kalam, both under the Open Font License. Code: MIT.
